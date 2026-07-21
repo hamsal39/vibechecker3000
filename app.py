@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 import urllib.parse
 from better_profanity import profanity
 
-st.set_page_config(page_title="THE VIBE CHECKER 3000", page_icon="😎", layout="wide")
+st.set_page_config(page_title="THE VIBE CHECKER 3000", layout="wide")
 
 
 st.markdown(
