@@ -7,8 +7,10 @@ from better_profanity import profanity
 import nltk
 
 nltk.download('punkt', quiet=True)
-nltk.download('movie_reviews', quiet=True)
+nltk.download('punkt_tab', quiet=True)
+nltk.download('averaged_perceptron_tagger', quiet=True)
 
+from textblob import TextBlob
 st.set_page_config(page_title="THE VIBE CHECKER 3000", layout="wide")
 
 
