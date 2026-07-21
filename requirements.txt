@@ -1,0 +1,6 @@
+streamlit
+textblob
+requests
+beautifulsoup4
+lxml
+better-profanity
