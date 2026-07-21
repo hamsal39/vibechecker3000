@@ -4,6 +4,10 @@ import requests
 from bs4 import BeautifulSoup
 import urllib.parse
 from better_profanity import profanity
+import nltk
+
+nltk.download('punkt', quiet=True)
+nltk.download('movie_reviews', quiet=True)
 
 st.set_page_config(page_title="THE VIBE CHECKER 3000", layout="wide")
 
