@@ -119,7 +119,7 @@ if the_thing_they_searched:
                     
             st.divider()
             if len(w_opinions) > len(l_opinions) and len(w_opinions) > len(mid_opinions):
-                st.balloons() # PARTY TIME
+                st.balloons() 
                 st.success(f"👑 FINAL VERDICT: **{the_thing_they_searched}** IS ABSOLUTELY GOATED!!! CHILL VIBES ONLY!!!")
             elif len(l_opinions) > len(w_opinions) and len(l_opinions) > len(mid_opinions):
                 st.error(f"💀 FINAL VERDICT: Everyone thinks **{the_thing_they_searched}** is total trash. Major L.")
